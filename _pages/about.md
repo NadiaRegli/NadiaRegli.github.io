@@ -11,7 +11,7 @@ profile:
   more_info: >
     <a href='https://www.linkedin.com/in/nadia-regli/'>linkedin.com/in/nadia-regli</a>
     <a href='mailto:nadia.regli166@gmail.com'>nadia.regli166@gmail.com</a>
-    <p>Brisbane, QLD, Australia.</p>
+    <p>Brisbane, QLD/ Melbourne, VIC</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
