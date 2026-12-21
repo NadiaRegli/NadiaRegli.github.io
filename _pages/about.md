@@ -9,7 +9,7 @@ profile:
   image: profile-photo.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <a href='https://www.linkedin.com/in/nadia-regli/'>linkedin.com/nadia-regli</a>
+    <a href='https://www.linkedin.com/in/nadia-regli/'>linkedin.com/in/nadia-regli</a>
     <a href='mailto:nadia.regli166@gmail.com'>nadia.regli166@gmail.com</a>
     <p>Brisbane, QLD, Australia.</p>
 
@@ -27,10 +27,14 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi, I'm Nadia Regli, a Mechatronics Engineer from the University of Queensland with software development experience spanning full-stack web platforms, and robotics, along with hands-on experience in hardware design and electronics. I enjoy getting into the detail of how systems work, diagnosing what's gone wrong, and building solutions that hold up in the real world.
+Hi, I'm Nadia Regli, a software and systems engineer with a Mechatronics Engineering (Honours) degree from the University of Queensland. I'm most interested in robotics and the point where software meets hardware, and I enjoy working out how systems behave, why they fail and how to make them reliable.
 
-Most recently, I worked as a full-stack developer at EY on a large-scale Australian health insurance platform, building features in Vue.js, C#, and Kentico across both the CMS and EAI teams. On the CMS team, I developed new APIs and maintained existing ones, coordinated cross-team integration work to connect with other platform APIs, conducted end-to-end performance testing to validate system behavior, and investigated and fixed defects. I built Vue.js frontends that consumed these APIs and handled their integration, contributing to both the CMS layer and broader platform architecture. On the EAI team, I built integration APIs using Azure Logic Apps and Azure Function Apps that connected the CRM, CMS, and OHI systems. I also contributed to a Kentico CMS migration to a newer platform version under a senior lead and implemented multi-factor authentication into our website sign-in process using Azure AD B2C, which I demonstrated directly to client-side C-suite executives. Beyond development, I conducted code reviews, mentored new team members, maintained technical documentation, and regularly supported the CMS team in my manager's absence.
+I currently work in the train control systems team at Queensland Rail, where I work on train control software in C++ and C, along with installation, testing and commissioning.
 
-My path into software also runs through hardware and robotics. As an Undergraduate Robotics Engineer at Universal Field Robots, I developed parking planner software for an autonomous underground mining robot using Python, C++, and ROS2 in a Linux environment, working through complex path-planning logic and debugging against real-world constraints. During my studies, I designed electrical schematics and PCBs in Altium Designer, built mechanical components in Autodesk Inventor, and built and tested mixed-signal circuits for an ECG device, alongside developing the PCB for an autonomous robotic platform. For my Honours thesis, I implemented a Doppler-enhanced LiDAR SLAM algorithm (Doppler-SiMpLE) in C++ and MATLAB for localisation in GPS-denied, feature-deficient environments, incorporating Doppler velocity measurements to improve robotic navigation accuracy. I also have experience tutoring engineering students at the University of Queensland in control systems and team-based design projects.
+My robotics experience includes developing a parking path planner for an autonomous underground mining robot at Universal Field Robots, using ROS 2, C++ and Python on Linux, and validating it in simulation. For my Honours thesis, I implemented Doppler-SiMpLE, a LiDAR SLAM algorithm in C++ and MATLAB that uses Doppler velocity measurements to improve localisation in feature-poor environments such as tunnels. I also tutored control engineering students at UQ, including helping them understand and apply PID control.
 
-I hold a Baseline security clearance and Australian citizenship. I'm motivated by building technology that solves meaningful problems and improves how people live and work, and I bring a structured, methodical approach shaped by both commercial software delivery and engineering environments where reliability matters.
+I like working on hardware too. I've designed schematics and PCBs in Altium Designer, modelled mechanical parts in Autodesk Inventor, and built and tested an ECG prototype. Lately I've been building analog drum circuits as a personal project.
+
+Previously, I was a full-stack developer at EY on a large Australian health insurance platform. I built features and integration APIs using C#, .NET, Vue.js and Azure, implemented multi-factor authentication, reviewed code and mentored new team members.
+
+I'm passionate about engineering, hard-working, quick to pick things up and I love learning, whether that's on the job or through projects at home. I'm an Australian citizen with a Baseline security clearance, and I'm motivated by building technology that solves meaningful problems.

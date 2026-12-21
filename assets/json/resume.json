@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Nadia Regli",
-    "label": "Mechatronics Engineer",
+    "label": "Software and Systems Engineer",
     "image": "",
     "email": "nadia.regli166@gmail.com",
     "phone": "(+61) 447 727 138",
     "url": "https://nadiaregli.github.io/",
-    "summary": "A Mechatronics Engineer with a Bachelor of Engineering (Hons) from the University of Queensland and software development experience spanning full-stack web platforms and robotics, along with hands-on experience in hardware design and electronics. I bring a detail-driven approach to diagnosing faults, testing systems, and working through complex technical challenges, supported by strong development skills in Vue.js, C#, Python, and C++, as well as hardware design and electronics expertise. I am seeking a technical role where I can apply my engineering and problem-solving skills to develop and maintain robust systems.",
+    "summary": "Software and systems engineer with a Bachelor of Engineering (Hons) in Mechatronics from the University of Queensland. I currently work on train control software in C++ and C, with experience in robotics, full-stack web platforms and electronics. I am most interested in robotics and the point where software meets hardware.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -28,6 +28,17 @@
     ]
   },
   "work": [
+    {
+      "name": "Queensland Rail",
+      "position": "Software and Systems Engineer",
+      "url": "",
+      "startDate": "2026-08-01",
+      "summary": "Train Control Systems <br> C++, C.",
+      "highlights": [
+        "Work on train control software in C++ and C.",
+        "Take part in installation, testing and commissioning of train control systems."
+      ]
+    },
     {
       "name": "Ernst & Young",
       "position": "Digital Engineering Technology Consultant",
@@ -107,7 +118,7 @@
       "position": "Mentor",
       "url": "https://abcn.com.au/",
       "startDate": "2026-03-24",
-      "endDate": "2026-03-24",
+      "endDate": "2026-05-24",
       "summary": "Volunteered for the ABCN Dulili Program to mentor First Nations students, beginning Year 9 and continuing to Year 10, Designed for, and in consultation with First Nations young people.",
       "highlights": [
         "Guided students in the group on how to effectively complete activities and tasks.",
@@ -163,13 +174,6 @@
   ],
   "certificates": [
     {
-      "name": "Baseline Security Clearance",
-      "date": "2024-05-01",
-      "issuer": "Australian Government",
-      "url": "",
-      "icon": "fa-solid fa-shield-halved"
-    },
-    {
       "name": "ROS2 Course Certification",
       "date": "2026-03-01",
       "issuer": "Udemy",
@@ -187,67 +191,34 @@
   "publications": [],
   "skills": [
     {
+      "name": "Robotics and Controls",
+      "level": "",
+      "icon": "",
+      "keywords": ["ROS 1 and 2", "Gazebo", "RViz", "Path planning", "LiDAR SLAM", "PID control", "Signal filtering", "Sensor integration"]
+    },
+    {
       "name": "Software Development",
       "level": "",
       "icon": "",
-      "keywords": [
-        "C# (.NET)",
-        "JavaScript",
-        "Vue.js",
-        "React.js",
-        "Python",
-        "C++",
-        "HTML",
-        "ROS 1 and 2",
-        "Linux (Ubuntu)",
-        "Git",
-        "GitHub",
-        "Azure DevOps",
-        "MATLAB"
-      ]
+      "keywords": ["C++", "C", "Python", "MATLAB", "CMake", "Linux (Ubuntu)", "C# (.NET)", "JavaScript", "Vue.js", "React.js", "HTML", "Git", "GitHub", "Azure DevOps"]
     },
     {
       "name": "Electronics",
       "level": "",
       "icon": "",
-      "keywords": [
-        "Altium Designer",
-        "LTSpice",
-        "Fritzing",
-        "Soldering and prototyping tools",
-        "Experience with circuit design, PCB layout and prototyping for mechatronic systems.",
-        "Experience with signal processing and sensor integration for mechatronic systems.",
-        "Experience with testing, debugging and troubleshooting of electronic systems for mechatronic applications.",
-        "Experience using oscilloscopes, multimeters and other electronic testing equipment to diagnose and resolve issues in electronic systems."
-      ]
+      "keywords": ["Altium Designer", "LTspice", "Fritzing", "Circuit design", "PCB layout", "Soldering and prototyping", "Signal processing", "Oscilloscopes and multimeters", "Testing and debugging"]
     },
     {
       "name": "Mechanical",
       "level": "",
       "icon": "",
-      "keywords": [
-        "Autodesk Inventor",
-        "SolidWorks",
-        "Ultimaker Cura",
-        "Experience with mechanical design, prototyping and testing for mechatronic systems.",
-        "Experience with 3D printing and CNC machining for rapid prototyping of mechanical components.",
-        "Experience with mechanical system integration and testing for mechatronic applications."
-      ]
+      "keywords": ["Autodesk Inventor", "SolidWorks", "UltiMaker Cura", "3D printing", "CNC machining", "Mechanical design", "System integration"]
     },
     {
-      "name": "Project Management and Collaboration",
+      "name": "Collaboration",
       "level": "",
       "icon": "",
-      "keywords": [
-        "Jira",
-        "Confluence",
-        "Agile Project Management",
-        "Experience mentoring and supporting junior team members in software development",
-        "Experience demonstrating technical solutions and communicating technical concepts to C-suite stakeholders and non-technical audiences.",
-        "Experience collaborating with cross-functional teams and vendors to deliver integrated solutions and improvements.",
-        "Experience producing technical documentation to support maintainability and knowledge sharing within engineering teams.",
-        "Experience creating team engagement initiatives to strengthen team culture and collaboration."
-      ]
+      "keywords": ["Agile", "Jira", "Confluence", "Mentoring", "Technical documentation", "Stakeholder presentations", "Cross-functional teamwork"]
     }
   ],
   "languages": [
@@ -296,32 +267,37 @@
   ],
   "projects": [
     {
-      "name": "ECG Design and Prototype - UQ",
-      "url": "https://nadiaregli.github.io/projects/ecg-project/",
-      "summary": "Designed, simulated, built and tested the electronics and processing for an ECG machine. Practiced electrical design, testing, analysis and signal processing.",
-      "highlights": ["LTSpice, Electrical design and prototyping, Arduino"]
-    },
-    {
       "name": "Underground AutoPrep Robot - UFR",
-      "summary": "Contributed to robotics software development for an autonomous underground mining robot, using Python and C++ in a Linux environment with ROS II. Gained experience with mining-specific robotic applications, particularly path-planning in underground spaces, and collaborated in team-based project discussions and implementations.",
+      "summary": "Developed a parking path planner for an autonomous underground mining robot using Python and C++ with ROS 2 on Linux, validated in simulation.",
       "highlights": ["ROS 2, C++, Python, Linux (Ubuntu), Gazebo, RViz, Git"]
-    },
-    {
-      "name": "Health Insurance Website - EY",
-      "summary": "Worked as a full-stack developer on both the CMS and EAI team for a leading Australian health insurance provider. Built and maintained front-end and back-end features using Vue.js and C#, ensuring smooth user experience across member, consultant and public portals.",
-      "highlights": ["Vue.js, C# (.NET), Agile project management, Azure DevOps, Azure Logic and Function Apps, Git, Jira, Confluence"]
     },
     {
       "name": "SLAM LiDAR Honours Thesis - UQ",
       "url": "https://nadiaregli.github.io/projects/slam-lidar-thesis-project/",
-      "summary": "Proposed and implemented Doppler-SiMpLE, a scanstitching algorithm that uses per-point Doppler velocity data from LiDAR sensors to improve localisation in geometrically-deficient environments like tunnels.",
+      "summary": "Proposed and implemented Doppler-SiMpLE, a scan-stitching algorithm that uses per-point Doppler velocity data from LiDAR sensors to improve localisation in geometrically-deficient environments like tunnels.",
       "highlights": ["C++, LiDAR integration, MATLAB, Report writing"]
     },
     {
       "name": "Autonomous Robot Defence System - UQ",
       "url": "https://nadiaregli.github.io/projects/robot-defence-system-project/",
-      "summary": "Autonomous mobile robot that navigates to an arena centre and engages IR targets with a laser pointer. Responsible for full PCB design and wiring, including schematic capture, component selection, footprint creation, design rule compliance, Gerber file generation, continuity testing, and soldering, using Altium Designer",
+      "summary": "Autonomous mobile robot that navigates to an arena centre and engages IR targets with a laser pointer. Responsible for full PCB design and wiring, including schematic capture, component selection, footprint creation, design rule compliance, Gerber file generation, continuity testing, and soldering, using Altium Designer.",
       "highlights": ["Altium Designer, Autodesk Inventor, PCB design and testing"]
+    },
+    {
+      "name": "Analog Drum Circuits - Personal Project",
+      "summary": "Building analog drum circuits from Moritz Klein's designs, starting with a bridged-T kick oscillator on breadboard. Traced and fixed audible hum on the audio output.",
+      "highlights": ["Analog electronics, Audio circuits, Breadboard prototyping"]
+    },
+    {
+      "name": "ECG Design and Prototype - UQ",
+      "url": "https://nadiaregli.github.io/projects/ecg-project/",
+      "summary": "Designed, simulated, built and tested the electronics and processing for an ECG machine. Practiced electrical design, testing, analysis and signal processing.",
+      "highlights": ["LTspice, Electrical design and prototyping, Arduino"]
+    },
+    {
+      "name": "Health Insurance Website - EY",
+      "summary": "Worked as a full-stack developer on both the CMS and EAI team for a leading Australian health insurance provider. Built and maintained front-end and back-end features using Vue.js and C#, ensuring smooth user experience across member, consultant and public portals.",
+      "highlights": ["Vue.js, C# (.NET), Agile project management, Azure DevOps, Azure Logic and Function Apps, Git, Jira, Confluence"]
     }
   ]
 }
